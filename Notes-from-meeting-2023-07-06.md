@@ -1,0 +1,3 @@
+As a result of this meeting it was realised that the already-prepared automatically-translated CIF ontology covers both the data perspective and the sign perspective so no further work is necessary in that area. Individual CIF data names correspond to properties. The main task is then to create concepts in the physicalistic perspective and then link them to properties in the sign perspective.
+
+An outstandig question is how, if at all, to represent a "structure", consisting of the atomic sites in the asymmetric unit, the space group, and the unit cell. The atomic sites cannot be understood without the other two.
